@@ -16,10 +16,10 @@ chmod u+x runtest
 6. Check if it has connected properly by lsusb (Amlogic Chip should be seen)
 7. Run runtest - it uses just simple u-boot.bin from our build.
 
-Now U-Boot should be uploaded to memory and then run. You can control U-Boot by command:
-./update bulkcmd "PLACE YOUR COMMAND"
-i.e.: 
-./update bulkcmd "printenv" will print your U-Boot environment variables
+Now U-Boot should be uploaded to memory and then run. You can control U-Boot by command:  
+./update bulkcmd "PLACE YOUR COMMAND"  
+i.e.:  
+./update bulkcmd "printenv" will print your U-Boot environment variables  
 
-**Note:**
+**Note:**  
 Not every is working yet - i.e. in U-Boot 2015 there are some problems with I2C. I don't know also how to run normal console. 
