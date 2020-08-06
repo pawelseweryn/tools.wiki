@@ -6,11 +6,11 @@ Please let me know, if something is wrong.
 **I don't take any responsibility for those tools and consequences of their usage.**
 
 **Other stuff**  
-[Connecting to Android, pushing and pulling files](https://github.com/pawelseweryn/tools/adb)  
-[Connecting to Android's screen](https://github.com/pawelseweryn/tools/scrcpy)
+[How-to-simple-connect-to-Android](https://github.com/pawelseweryn/tools/How-to-simple-connect-to-Android)  
+[Connecting to Android screen](https://github.com/pawelseweryn/tools/Connecting-to-Android-screen)
 
 **Khadas VIM3**  
-[Uploading program to RAM and running it](https://github.com/pawelseweryn/tools/runtest)
+[Uploading program to RAM and running it](https://github.com/pawelseweryn/tools/VIM3-uploading-program-to-RAM)
 
 
 
